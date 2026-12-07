@@ -1,7 +1,7 @@
 /**
- * 日本語ロケールパック（子皿ドキュメントリーダー 1.0.x 向け）
+ * 日本語ロケールパック（子皿ドキュメントリーダー 1.0.x / 1.1.0 まで）
  *
- * キーはアプリ本体の zh-CN.ts と 1:1 対応（838 件）。
+ * key は本体の zh-CN.ts と 1:1 対応（838 件）。
  * 保守期間：本アプリ 1.1.0 正式版まで。それ以降は更新しません。
  */
 module.exports = {
@@ -14,8 +14,7 @@ module.exports = {
   "about.checkUpdate": '更新を確認',
   "about.checking": '確認中…',
   "about.donateMore": 'その他の方法（WeChat / Alipay の QR コード）',
-  "about.donateNote": 'お役に立てたなら、作者にコーヒーを一杯 ☕
-ご意見・ご質問はメールで：fstoer{\'@\'}foxmail.com',
+  "about.donateNote": 'お役に立てたなら、作者にコーヒーを一杯 ☕\nご意見・ご質問はメールで：fstoer{\'@\'}foxmail.com',
   "about.donateVoluntary": '（任意の支援で、機能には影響しません）',
   "about.foundNewVersion": '新しいバージョン {version} があります',
   "about.gplNotice": 'Word エクスポートプラグイン（markdown-to-docx）は GPL-2.0-or-later の独立した著作物です。ソースコード公開：',
@@ -63,9 +62,7 @@ module.exports = {
   "batch.removeBody": '選択した {n} 件をツリーから削除しますか？ディスク上のファイルは削除されません。',
   "batch.removeTitle": 'ノードを一括削除',
   "batch.removed": 'ツリーから {n} 件を削除しました',
-  "batch.trashBody": '選択した {n} 件をゴミ箱へ移動しますか？
-
-{names}{more}',
+  "batch.trashBody": '選択した {n} 件をゴミ箱へ移動しますか？\n\n{names}{more}',
   "batch.trashPartial": '{ok} 件を削除、{fail} 件は失敗しました（使用中の可能性）',
   "batch.trashTitle": 'ディスク上のファイルを削除',
   "batch.trashed": '{ok} 件をゴミ箱へ移動しました',
@@ -126,8 +123,7 @@ module.exports = {
   "ctx.menu.tempNoOthers": '一時グループに他のノードはありません',
   "ctx.menu.toggleEdit": '整理モードに入る…',
   "ctx.noDiskDir": '仮想グループには対応するディスク上のフォルダーがありません',
-  "ctx.removeBody": 'ツリーから {what} を削除しますか？
-ディスク上のファイルは削除されません。',
+  "ctx.removeBody": 'ツリーから {what} を削除しますか？\nディスク上のファイルは削除されません。',
   "ctx.removeDoc": 'ドキュメント「{name}」',
   "ctx.removeGroup": 'グループ「{name}」{extra}',
   "ctx.removeGroupExtra": 'と {n} 個の子項目',
@@ -136,16 +132,10 @@ module.exports = {
   "ctx.renameBody": '表示名のみ変更し、ディスク上のファイル名は変更しません',
   "ctx.renameTitle": '名前を変更',
   "ctx.revealFailed": 'フォルダーを開けませんでした：{error}',
-  "ctx.trashDirBody": 'フォルダーごとゴミ箱へ移動：
-{path}
-
-{extra}ディスク上の実ファイルも一緒にゴミ箱へ入ります（復元可能）。',
+  "ctx.trashDirBody": 'フォルダーごとゴミ箱へ移動：\n{path}\n\n{extra}ディスク上の実ファイルも一緒にゴミ箱へ入ります（復元可能）。',
   "ctx.trashDirExtra": '{n} 件の登録済み子項目があり、',
   "ctx.trashDirTitle": 'ディスク上のフォルダーを削除',
-  "ctx.trashFileBody": 'ファイルをゴミ箱へ移動：
-{path}
-
-この操作ではすぐに完全削除されず、ゴミ箱から復元できます。',
+  "ctx.trashFileBody": 'ファイルをゴミ箱へ移動：\n{path}\n\nこの操作ではすぐに完全削除されず、ゴミ箱から復元できます。',
   "ctx.trashFileTitle": 'ディスク上のファイルを削除',
   "dialog.imageReportFooter": '行をダブルクリックするとエクスプローラーで表示します。圧縮前の元画像は backups\\images にバックアップされます',
   "docViewer.changed": 'ファイルがディスク上で変更されました',
@@ -256,15 +246,13 @@ module.exports = {
   "imageReport.colSize": 'サイズ',
   "imageReport.compress": '圧縮',
   "imageReport.compressAll": '大きすぎる画像をすべて圧縮（{n}）',
-  "imageReport.compressBody": '{n} 枚の画像を圧縮します（JPEG 品質 80、PNG の長辺を {max}px に縮小）。
-元画像は先に backups/images/ へバックアップされ、手動で復元できます。',
+  "imageReport.compressBody": '{n} 枚の画像を圧縮します（JPEG 品質 80、PNG の長辺を {max}px に縮小）。\n元画像は先に backups/images/ へバックアップされ、手動で復元できます。',
   "imageReport.compressDone": '圧縮が完了しました：成功 {n} 枚',
   "imageReport.compressItemFailed": '{name} の圧縮に失敗しました：{error}',
   "imageReport.compressOk": '圧縮を開始',
   "imageReport.compressTitle": '画像を一括圧縮',
   "imageReport.deleteAgain": '再確認しますか？',
-  "imageReport.deleteBody": '未参照の画像をゴミ箱へ移動しますか？
-{path}',
+  "imageReport.deleteBody": '未参照の画像をゴミ箱へ移動しますか？\n{path}',
   "imageReport.deleteFailed": '削除に失敗しました：{error}',
   "imageReport.deleteTitle": '画像を削除',
   "imageReport.itemDone": '{name}：{before} → {after}',
@@ -388,18 +376,9 @@ module.exports = {
   "plugin.error.localePack": '言語パックの読み込みに失敗しました',
   "plugin.error.themePack": 'テーマパックの適用に失敗しました',
   "plugin.error.unsupported": '未対応の種類：{type}',
-  "plugin.install.body": '「{name}」({badge}) をインストールします。
-
-· 提供元：{source}｜週間ダウンロード：{weekly}
-· プラグインのコードはこの端末で実行され、Markdown の描画結果と画面内容を変更できます
-信頼できる提供元のプラグインのみインストールしてください。',
+  "plugin.install.body": '「{name}」({badge}) をインストールします。\n\n· 提供元：{source}｜週間ダウンロード：{weekly}\n· プラグインのコードはこの端末で実行され、Markdown の描画結果と画面内容を変更できます\n信頼できる提供元のプラグインのみインストールしてください。',
   "plugin.install.title": 'プラグインをインストール',
-  "plugin.install.unreviewedBody": '未審査のプラグイン「{name}」をインストールします。
-
-· 提供元：{source}｜週間ダウンロード：{weekly}
-· 審査状態：未審査（人による審査も AI 審査も未実施）
-· プラグインのコードはこの端末で実行され、ドキュメントを読み取り、Markdown の描画結果と画面内容を変更できます
-提供元が信頼できることを確認してからインストールしてください（インストールのたびに確認します）。',
+  "plugin.install.unreviewedBody": '未審査のプラグイン「{name}」をインストールします。\n\n· 提供元：{source}｜週間ダウンロード：{weekly}\n· 審査状態：未審査（人による審査も AI 審査も未実施）\n· プラグインのコードはこの端末で実行され、ドキュメントを読み取り、Markdown の描画結果と画面内容を変更できます\n提供元が信頼できることを確認してからインストールしてください（インストールのたびに確認します）。',
   "plugin.install.unreviewedTitle": '未審査のプラグインをインストール',
   "plugin.lang": '言語：{lang}',
   "plugin.langWithAliases": '言語：{lang}（{aliases}）',
@@ -664,8 +643,7 @@ module.exports = {
   "startup.later": '後で',
   "startup.migrated": '公開ドキュメントフォルダーへ移行しました：/storage/emulated/0/子皿文档阅读器/文档',
   "startup.noPermission": '「すべてのファイルへのアクセス」権限が未許可です。設定 → データ → 権限を許可 から設定してください',
-  "startup.revokedBody": '「すべてのファイルへのアクセス」権限がシステムに取り消されました（上書きインストール後によく起こります）。
-ドキュメントの読み書きができないため、再許可が必要です。',
+  "startup.revokedBody": '「すべてのファイルへのアクセス」権限がシステムに取り消されました（上書きインストール後によく起こります）。\nドキュメントの読み書きができないため、再許可が必要です。',
   "startup.revokedTitle": 'ストレージ権限が取り消されました',
   "state.clearBody": '最近開いた項目、お気に入り、すべての閲覧位置を消去しますか？',
   "state.clearOk": 'クリア',
@@ -702,8 +680,7 @@ module.exports = {
   "tree.notSet": '未設定',
   "tree.organizing": '整理中',
   "tree.pickRoot": 'フォルダーを選択',
-  "tree.rebuildBody": '再構築はディスクの現状を再スキャンし、現在の tree.json を上書きします（ドキュメントノード配下の子ドキュメント階層も含む）。
-上書き前に tree.json.bak を自動で作成します。ディスク上の md ファイルは変更されません。',
+  "tree.rebuildBody": '再構築はディスクの現状を再スキャンし、現在の tree.json を上書きします（ドキュメントノード配下の子ドキュメント階層も含む）。\n上書き前に tree.json.bak を自動で作成します。ディスク上の md ファイルは変更されません。',
   "tree.rebuildOk": '再構築を実行',
   "tree.rebuildTitle": 'フォルダーツリーを再構築しますか？',
   "tree.rebuilt": 'ディスクの現状でフォルダーツリーを再構築しました',
@@ -715,16 +692,14 @@ module.exports = {
   "tree.tipEdit": '整理モードが有効です：ノードをドラッグして階層を変更できます。外部のドキュメントを実際のグループへドロップすると複製が作成されます。',
   "tree.tipRead": 'ツリーは読み取り専用です。右上の ✎ で整理モードに入ると、ドラッグや右クリックで構造を調整できます。',
   "tree.view": '表示',
-  "update.androidBody": '{version} をダウンロードしてインストールします。ダウンロード後にシステムのインストーラーが起動するので、案内に従って上書きインストールを完了してください。
-編集中の内容は先に保存することをおすすめします。',
+  "update.androidBody": '{version} をダウンロードしてインストールします。ダウンロード後にシステムのインストーラーが起動するので、案内に従って上書きインストールを完了してください。\n編集中の内容は先に保存することをおすすめします。',
   "update.androidOk": 'ダウンロードしてインストール',
   "update.assocFixFailed": '修復に失敗しました：{error}',
   "update.assocFixed": '.md の既定のプログラムをこのアプリに設定しました（システムからもう一度確認される場合があります。「常に」を選んでください）',
   "update.cacheCleared": 'キャッシュを {size} 削除しました（一部のファイルは再起動後に解放される場合があります）',
   "update.cacheFailed": '削除に失敗しました：{error}',
   "update.checkFailed": '更新の確認に失敗しました：{error}',
-  "update.desktopBody": '{version} をダウンロードしてインストールします。完了後に自動で再起動します。
-編集中の内容は先に保存することをおすすめします。',
+  "update.desktopBody": '{version} をダウンロードしてインストールします。完了後に自動で再起動します。\n編集中の内容は先に保存することをおすすめします。',
   "update.desktopOk": '今すぐ更新',
   "update.failed": '更新に失敗しました：{error}',
   "update.installed": '更新をインストールしました。再起動しています…',
