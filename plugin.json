@@ -1,0 +1,23 @@
+{
+  "id": "locale-pack-ja",
+  "name": "日本語 ロケールパック",
+  "nameEn": "Japanese locale pack",
+  "nameJa": "日本語 ロケールパック",
+  "nameZhTW": "日文語言包",
+  "nameZhCN": "日语语言包",
+  "version": "1.0.0",
+  "type": "locale-pack",
+  "locale": "ja",
+  "localeName": "日本語",
+  "main": "ja.js",
+  "description": "子皿ドキュメントリーダーの日本語 UI を提供します（838 キー）。",
+  "descriptionEn": "Japanese UI translation for Zimin Document Reader (838 keys).",
+  "descriptionJa": "子皿ドキュメントリーダーの日本語 UI を提供します（838 キー）。",
+  "descriptionZhTW": "提供子皿文檔閱讀器的日文介面翻譯（838 個條目）。",
+  "author": "fstoer",
+  "license": "GPL-2.0-or-later",
+  "minApiVersion": 1,
+  "source": "market",
+  "category": "内容组织",
+  "repository": "https://github.com/fstoer-a/plugin-ja-locale"
+}
